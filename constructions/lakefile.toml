@@ -1,0 +1,91 @@
+name = "design734"
+version = "0.1.0"
+defaultTargets = ["AffineTrace", "Ambient", "Coarse", "Colors", "Corners", "Counts", "Dense", "Design734", "Discrepancy", "Grid", "Group", "Ladder", "Layers", "Linear", "Many", "Mixing", "Pairs", "Pivots", "Profile", "Rigid", "Secants", "Spread", "Square", "Thin", "Upper", "Walks"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.1"
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures.git"
+rev = "2b2948b71928c7ed08fd6f32622d83f8379fc77b"
+
+[[lean_lib]]
+name = "Design734"
+
+[[lean_lib]]
+name = "Spread"
+
+[[lean_lib]]
+name = "Thin"
+
+[[lean_lib]]
+name = "Coarse"
+
+[[lean_lib]]
+name = "Group"
+
+[[lean_lib]]
+name = "Ladder"
+
+[[lean_lib]]
+name = "Layers"
+
+[[lean_lib]]
+name = "Linear"
+
+[[lean_lib]]
+name = "Rigid"
+
+[[lean_lib]]
+name = "Square"
+
+[[lean_lib]]
+name = "Mixing"
+
+[[lean_lib]]
+name = "Secants"
+
+[[lean_lib]]
+name = "Pairs"
+
+[[lean_lib]]
+name = "Many"
+
+[[lean_lib]]
+name = "Colors"
+
+[[lean_lib]]
+name = "Profile"
+
+[[lean_lib]]
+name = "Upper"
+
+[[lean_lib]]
+name = "Ambient"
+
+[[lean_lib]]
+name = "Pivots"
+
+[[lean_lib]]
+name = "Discrepancy"
+
+[[lean_lib]]
+name = "Walks"
+
+[[lean_lib]]
+name = "Grid"
+
+[[lean_lib]]
+name = "Dense"
+
+[[lean_lib]]
+name = "Corners"
+
+[[lean_lib]]
+name = "AffineTrace"
+
+[[lean_lib]]
+name = "Counts"

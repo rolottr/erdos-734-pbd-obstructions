@@ -1,0 +1,11 @@
+name = "PBD734"
+version = "0.1.0"
+defaultTargets = ["PBD734"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures.git"
+rev = "2512c4587496855544953c73874432e58fa3ab6d"
+
+[[lean_lib]]
+name = "PBD734"
